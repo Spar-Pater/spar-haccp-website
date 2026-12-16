@@ -1,6 +1,6 @@
 ---
 title: 'Ontvangst goederen 51 jaar 2026'
-date: 2026-12-15
+date: 2026-12-16
 author: Spar Pater
 description: 'Ontvangst logboek'
 categories:
@@ -15,6 +15,9 @@ tags:
 | Monday | Spar-KW | 4.0°C | &check; | &check; | | DPater |
 | Monday | Spar-Vers | 1.6°C | &check; | &check; | | DPater |
 | Tuesday | Weidenaar | 0.4°C | &check; | &check; | | DPater |
+| Wednesday | Spar-Diepvries | -21.1°C | &check; | &check; | | WPater |
+| Wednesday | Spar-KW | 4.0°C | &check; | &check; | | WPater |
+| Wednesday | Spar-Vers | 0.7°C | &check; | &check; | | WPater |
 
 ## Opmerkingen
 
