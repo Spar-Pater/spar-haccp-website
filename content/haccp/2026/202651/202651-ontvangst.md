@@ -1,6 +1,6 @@
 ---
 title: 'Ontvangst goederen 51 jaar 2026'
-date: 2026-12-19
+date: 2026-12-20
 author: Spar Pater
 description: 'Ontvangst logboek'
 categories:
